@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Birthday, KIM 🎉</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="no-scroll">
+  <div id="intro" class="intro" role="dialog" aria-modal="true">
+    <div class="intro-inner">
+      <h1>Happy Birthday, <span class="accent">KIM</span> 🎉</h1>
+      <p class="intro-sub">Press the button to see your surprise slideshow.</p>
+      <div class="intro-actions">
+        <button id="startIntroBtn" class="btn">Open Surprise 🎁</button>
+      </div>
+    </div>
+  </div>
+  <main class="page">
+    <header class="hero">
+      <div class="hero-inner">
+        <h1>Happy Birthday, <span class="accent">KIM</span> 🎂</h1>
+        <p class="sub">Wishing you a day full of love, laughter, and unforgettable moments.</p>
+        <div class="actions">
+          <button id="startSlideshow" class="btn">Play Slideshow ▶</button>
+          <a href="#gallery" class="btn ghost">View Photos</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="message" class="card message">
+      <h2>A little note</h2>
+      <p>
+        Kim — you make every day brighter. Happy birthday from all of us. Here's a small collection of moments we cherish.
+      </p>
+    </section>
+
+    <section id="gallery" class="gallery">
+      <h2>Photos</h2>
+      <div class="grid">
+        <button class="photo" data-index="0">
+          <img src="WhatsApp%20Image%202026-02-02%20at%2015.16.22.jpeg" alt="Photo 1">
+        </button>
+        <button class="photo" data-index="1">
+          <img src="WhatsApp%20Image%202026-02-02%20at%2015.16.23%20%281%29.jpeg" alt="Photo 2">
+        </button>
+        <button class="photo" data-index="2">
+          <img src="WhatsApp%20Image%202026-02-02%20at%2015.16.23%20%282%29.jpeg" alt="Photo 3">
+        </button>
+        <button class="photo" data-index="3">
+          <img src="WhatsApp%20Image%202026-02-02%20at%2015.16.23.jpeg" alt="Photo 4">
+        </button>
+        <button class="photo" data-index="4">
+          <img src="WhatsApp%20Image%202026-02-02%20at%2015.16.24.jpeg" alt="Photo 5">
+        </button>
+      </div>
+    </section>
+
+    <!-- Modal / Lightbox -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <button class="close" aria-label="Close">✕</button>
+      <button class="nav prev" aria-label="Previous">←</button>
+      <button class="nav next" aria-label="Next">→</button>
+      <div class="lightbox-content">
+        <img id="lightboxImage" src="" alt="">
+        <div id="caption" class="caption"></div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <small>Made for Kim — Open this file in your browser to view the card.</small>
+      <small class="copyright">© 2026 King'sMan Co. All rights reserved.</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
